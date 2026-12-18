@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Elite Cricket 3D</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<canvas id="c"></canvas>
+
+<div id="hud" class="hide">
+  <div id="score"><b id="sc">0/0</b><span id="ov">0.0 ov</span><span id="rr"></span></div>
+  <div id="info"></div>
+  <div id="tm"><i></i></div>
+  <div id="bt"></div>
+  <div id="side"><button id="cam">Camera</button><button id="snd">Sound</button><button id="quit">Menu</button></div>
+  <div id="banner"></div>
+</div>
+
+<div id="pad" class="hide">
+  <div class="grp l"><button data-s="def">Defend</button><button data-s="pull">Pull</button></div>
+  <div class="grp r"><button data-s="cut">Cut</button><button data-s="cover">Cover</button><button data-s="drive" class="big">Drive</button><button data-s="loft" class="aggr">Loft</button></div>
+</div>
+
+<div id="menu">
+  <div class="card">
+    <h1>Elite Cricket 3D</h1>
+    <p class="sub">Bat against fast, spin and swing. Time your shot as the ball arrives.</p>
+    <label>Mode
+      <select id="mode"><option value="quick">Quick Match (score attack)</option><option value="chase">Chase the Target</option><option value="prac">Practice (unlimited)</option></select></label>
+    <label>Overs <select id="ovs"><option>2</option><option>5</option><option>10</option><option>20</option></select></label>
+    <label>Difficulty <select id="diff"><option value="0">Easy</option><option value="1">Normal</option><option value="2">Hard</option></select></label>
+    <label>Bowling <select id="btype"><option value="mix">Mixed</option><option>FAST</option><option>MEDIUM</option><option>SPIN</option><option>YORKER</option><option>BOUNCER</option><option>SWING</option></select></label>
+    <button id="play">Play</button>
+    <p class="help">Touch: tap = drive, swipe left = pull, right = cover, up = loft, down = defend, or use the buttons.<br>
+    Keyboard: Space drive, A pull, D cover, E cut, W loft, S defend, C camera. Hold &larr; / &rarr; to aim. Press when the timing bar turns green.</p>
+    <p id="best"></p>
+  </div>
+</div>
+
+<div id="end" class="hide"><div class="card"><h1 id="et"></h1><p id="es"></p><button id="again">Play again</button><button id="home" class="ghost">Menu</button></div></div>
+<div id="rot">Rotate your phone to landscape</div>
+<div id="err" class="hide"></div>
+
+<script src="three.min.js" onerror="window.__fb=1;var s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js';s.onload=function(){var g=document.createElement('script');g.src='game.js';document.body.appendChild(g)};document.body.appendChild(s)"></script>
+<script>if(!window.__fb)document.write('<script src="game.js"><\/script>')</script>
+</body>
+</html>
